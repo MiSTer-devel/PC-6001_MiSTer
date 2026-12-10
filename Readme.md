@@ -59,6 +59,10 @@ which needs DISK.ROM in boot.rom (on the PC-6001 also the N60 Extended BASIC car
 built-in drive. On the mkIISR the unit is a PC-6031SR and takes 1DD disks (80 tracks), as SR software comes on.
 mkII disks that start with a `SYS` program boot by themselves. Writes are saved back to the image on the SD card.
 
+**Machine > Disk unit** (Auto, On, Off): a connected disk unit takes BASIC memory, and some tape software
+needs a machine without one. With Auto the unit is connected only while a disk is mounted (mounting the first
+disk resets the machine).
+
 The core can't make an image file larger, so to format a new disk, start from a full-size blank:
 `python3 tools/blank_d88.py new.d88` (1D) or `--1dd` (1DD, for the SR).
 
